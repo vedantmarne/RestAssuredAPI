@@ -1,0 +1,15 @@
+package models.request;
+
+public class CollectionRecord {
+
+    private int total;
+    private String status;
+
+    public CollectionRecord(int total, String status) {
+        this.total = total;
+        this.status = status;
+    }
+
+    public int getTotal() { return total; }
+    public String getStatus() { return status; }
+}
